@@ -1,2 +1,2 @@
-* GITHUB IS INACTIVE, MOVED TO [[https://codeberg.org/charged/][https://codeberg.org/charged/]]
+* GITHUB IS INACTIVE, MOVED TO [[https://worktree.ca/charged/][https://worktree.ca/charged/]]
 The only updated repo on this page is my website, as it is hosted on GitHub pages.
