@@ -60,18 +60,25 @@ I'm very comfortable using AI tools — if a model helps me build what I'm aimin
   <sub>models i've used for coding</sub>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/luna_6-555371?style=flat-square&labelColor=1c2324" alt="luna 6" />
-  <img src="https://img.shields.io/badge/sol_6.1-555371?style=flat-square&labelColor=1c2324" alt="sol 6.1" />
-  <img src="https://img.shields.io/badge/sol_6.2-555371?style=flat-square&labelColor=1c2324" alt="sol 6.2" />
-  <img src="https://img.shields.io/badge/astra_6.2-555371?style=flat-square&labelColor=1c2324" alt="astra 6.2" />
-  <img src="https://img.shields.io/badge/hydrogen-555371?style=flat-square&labelColor=1c2324" alt="hydrogen" />
-  <img src="https://img.shields.io/badge/helium-555371?style=flat-square&labelColor=1c2324" alt="helium" />
-  <img src="https://img.shields.io/badge/neon-555371?style=flat-square&labelColor=1c2324" alt="neon" />
-  <br />
-  <img src="https://img.shields.io/badge/qwen_2.5_coder-local_%C2%B7_unpublished-323047?style=flat-square&labelColor=1c2324" alt="qwen 2.5 coder (no published code)" />
-  <img src="https://img.shields.io/badge/qwen_4_(35b--a3b)-local_%C2%B7_unpublished-323047?style=flat-square&labelColor=1c2324" alt="qwen 4 35b-a3b (no published code)" />
-</p>
+<table>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <img src="assets/openai.svg" width="28" height="28" alt="OpenAI logo" /><br />
+      <strong>OpenAI</strong><br /><br />
+      <sub><code>luna 6</code> · <code>sol 6.1</code><br /><code>sol 6.2</code> · <code>astra 6.2</code></sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <img src="https://cdn.simpleicons.org/googlegemini/a59dd8" width="28" height="28" alt="Google Gemini logo" /><br />
+      <strong>Gemini</strong><br /><br />
+      <sub><code>hydrogen</code> · <code>helium</code><br /><code>neon</code></sub>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <img src="https://cdn.simpleicons.org/qwen/a59dd8" width="28" height="28" alt="Qwen logo" /><br />
+      <strong>Qwen</strong> <sub><em>(local)</em></sub><br /><br />
+      <sub><code>2.5 coder</code> · <code>4 (35b-a3b)</code><br /><em>no published code</em></sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 
