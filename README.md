@@ -121,15 +121,15 @@ I'm very comfortable using AI tools — if a model helps me build what I'm aimin
   <tr>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/chargedcs/glissui/master/docs/media/glissuite-logo.png" width="44" height="44" align="left" alt="GlissUI logo" />
-      <strong>&nbsp;&nbsp;<a href="https://worktree.ca/charged/glissui">GlissUI ↗</a></strong><br />
-      <sub>&nbsp;&nbsp;<code>Kotlin</code> · <a href="https://github.com/chargedcs/glissui">mirror</a></sub>
+      <strong>&nbsp;&nbsp;<a href="https://github.com/chargedcs/glissui">GlissUI</a></strong><br />
+      <sub>&nbsp;&nbsp;<code>Kotlin</code> · <a href="https://worktree.ca/charged/glissui">worktree ↗</a></sub>
       <br clear="left" />
       <p>Shared liquid glass design system &amp; Compose backbone — refractive optics, floating dock physics, glyphs, and theme tokens.</p>
     </td>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/chargedcs/glissend/master/docs/media/glissend-logo.png" width="44" height="44" align="left" alt="Glissend logo" />
-      <strong>&nbsp;&nbsp;<a href="https://worktree.ca/charged/glissend">Glissend ↗</a></strong><br />
-      <sub>&nbsp;&nbsp;<code>Kotlin</code> · <a href="https://github.com/chargedcs/glissend">mirror</a></sub>
+      <strong>&nbsp;&nbsp;<a href="https://github.com/chargedcs/glissend">Glissend</a></strong><br />
+      <sub>&nbsp;&nbsp;<code>Kotlin</code> · <a href="https://worktree.ca/charged/glissend">worktree ↗</a></sub>
       <br clear="left" />
       <p>Fast, private SMS &amp; MMS client with live refraction, switchable Liquid/Frosted glass, reactions, and per-chat themes.</p>
     </td>
@@ -137,15 +137,15 @@ I'm very comfortable using AI tools — if a model helps me build what I'm aimin
   <tr>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/chargedcs/glisscall/master/docs/media/glisscall-logo.png" width="44" height="44" align="left" alt="Glisscall logo" />
-      <strong>&nbsp;&nbsp;<a href="https://worktree.ca/charged/glisscall">Glisscall ↗</a></strong><br />
-      <sub>&nbsp;&nbsp;<code>Kotlin</code> · <a href="https://github.com/chargedcs/glisscall">mirror</a></sub>
+      <strong>&nbsp;&nbsp;<a href="https://github.com/chargedcs/glisscall">Glisscall</a></strong><br />
+      <sub>&nbsp;&nbsp;<code>Kotlin</code> · <a href="https://worktree.ca/charged/glisscall">worktree ↗</a></sub>
       <br clear="left" />
       <p>Private phone &amp; dialer featuring a luminous glass keypad, T9 contact search, and a full-screen <code>InCallService</code> caller UI.</p>
     </td>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/chargedcs/glisscalc/master/docs/media/glisscalc-logo.png" width="44" height="44" align="left" alt="Glisscalc logo" />
-      <strong>&nbsp;&nbsp;<a href="https://worktree.ca/charged/glisscalc">Glisscalc ↗</a></strong><br />
-      <sub>&nbsp;&nbsp;<code>Kotlin</code> · <a href="https://github.com/chargedcs/glisscalc">mirror</a></sub>
+      <strong>&nbsp;&nbsp;<a href="https://github.com/chargedcs/glisscalc">Glisscalc</a></strong><br />
+      <sub>&nbsp;&nbsp;<code>Kotlin</code> · <a href="https://worktree.ca/charged/glisscalc">worktree ↗</a></sub>
       <br clear="left" />
       <p>High-precision scientific &amp; programmer calculator, 12-category unit converter, tip splitter, and interactive 2D function grapher.</p>
     </td>
@@ -160,15 +160,15 @@ I'm very comfortable using AI tools — if a model helps me build what I'm aimin
   <tr>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/chargedcs/opaltype/master/docs/media/opaltype.svg" width="44" height="44" align="left" alt="Opaltype icon" />
-      <strong>&nbsp;&nbsp;<a href="https://worktree.ca/charged/opaltype">Opaltype ↗</a></strong><br />
-      <sub>&nbsp;&nbsp;<code>Java</code> · <a href="https://github.com/chargedcs/opaltype">mirror</a></sub>
+      <strong>&nbsp;&nbsp;<a href="https://github.com/chargedcs/opaltype">Opaltype</a></strong><br />
+      <sub>&nbsp;&nbsp;<code>Java</code> · <a href="https://worktree.ca/charged/opaltype">worktree ↗</a></sub>
       <br clear="left" />
       <p>Glass keyboard for Android with Canadian English, Canadian French, phonetic Bangla, offline dictionary, and on-device dictation.</p>
     </td>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/chargedcs/krillport/master/docs/media/krillport-logo.png" width="44" height="44" align="left" alt="Krillport lighthouse icon" />
-      <strong>&nbsp;&nbsp;<a href="https://worktree.ca/charged/krillport">Krillport ↗</a></strong><br />
-      <sub>&nbsp;&nbsp;<code>JS</code> · <a href="https://krillport.pages.dev">play ↗</a> · <a href="https://github.com/chargedcs/krillport">mirror</a></sub>
+      <strong>&nbsp;&nbsp;<a href="https://github.com/chargedcs/krillport">Krillport</a></strong><br />
+      <sub>&nbsp;&nbsp;<code>JS</code> · <a href="https://krillport.pages.dev">play ↗</a> · <a href="https://worktree.ca/charged/krillport">worktree ↗</a></sub>
       <br clear="left" />
       <p>Six-world pixel-art browser trivia arcade with sourced questions, Daily &amp; Unlimited modes, and zero npm dependencies.</p>
     </td>
@@ -176,8 +176,8 @@ I'm very comfortable using AI tools — if a model helps me build what I'm aimin
   <tr>
     <td width="50%" valign="top">
       <img src="https://cdn.simpleicons.org/nixos/a59dd8" width="44" height="44" align="left" alt="NixOS logo" />
-      <strong>&nbsp;&nbsp;<a href="https://worktree.ca/charged/dotfiles">dotfiles ↗</a></strong><br />
-      <sub>&nbsp;&nbsp;<code>Nix</code> · <a href="https://github.com/chargedcs/dotfiles">mirror</a></sub>
+      <strong>&nbsp;&nbsp;<a href="https://github.com/chargedcs/dotfiles">dotfiles</a></strong><br />
+      <sub>&nbsp;&nbsp;<code>Nix</code> · <a href="https://worktree.ca/charged/dotfiles">worktree ↗</a></sub>
       <br clear="left" />
       <p>Declarative NixOS &amp; Home Manager flake for <code>surge</code> and <code>volt</code> — both running Niri, Nixvim, and local AI tooling.</p>
     </td>
