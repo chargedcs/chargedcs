@@ -80,6 +80,35 @@ I'm very comfortable using AI tools — if a model helps me build what I'm aimin
   </tr>
 </table>
 
+<p align="center">
+  <sub>harnesses i've used</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <img src="assets/openai.svg" width="24" height="24" alt="OpenAI logo" /><br />
+      <strong>Codex</strong><br />
+      <sub>ChatGPT desktop tab</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="https://cdn.simpleicons.org/googlegemini/a59dd8" width="24" height="24" alt="Google Gemini logo" /><br />
+      <strong>antigravity-hub</strong><br />
+      <sub>Google Antigravity</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="https://cdn.simpleicons.org/claude/a59dd8" width="24" height="24" alt="Claude logo" /><br />
+      <strong>Claude Code</strong><br />
+      <sub>Claude desktop tab</sub>
+    </td>
+    <td width="25%" align="center" valign="top">
+      <img src="https://cdn.simpleicons.org/opencode/a59dd8" width="24" height="24" alt="OpenCode logo" /><br />
+      <strong>OpenCode</strong><br />
+      <sub>Desktop app</sub>
+    </td>
+  </tr>
+</table>
+
 <br />
 
 ## <img src="https://raw.githubusercontent.com/chargedcs/glissui/master/docs/media/glissuite-logo.png" width="22" height="22" align="absmiddle" alt="" /> &nbsp;Glissuite
