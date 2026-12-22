@@ -212,7 +212,7 @@ I'm very comfortable using AI tools — if a model helps me build what I'm aimin
 ```
 
 <p align="center">
-  <sub>original work across my repos is in the public domain under the <a href="https://unlicense.org/">Unlicense ↗</a></sub>
+  <sub>original work here &amp; across my repos is in the public domain under the <a href="UNLICENSE">Unlicense</a></sub>
   <br /><br />
   <img src="https://komarev.com/ghpvc/?username=chargedcs&color=555371&labelColor=1c2324&style=flat-square&label=views" alt="Profile views" />
 </p>
