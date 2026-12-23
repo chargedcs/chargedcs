@@ -11,7 +11,7 @@
 <h1 align="center">charged</h1>
 
 <p align="center">
-  <sub>aka <strong>sou</strong> · ontario, canada</sub>
+  <sub>aka <strong>sou</strong> · ontario, canada · <a href="./README.fr-CA.md">version française (fr-ca)</a></sub>
 </p>
 
 <p align="center">
